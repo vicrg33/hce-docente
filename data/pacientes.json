@@ -1,0 +1,1081 @@
+[
+  {
+    "nombre": "Elena",
+    "apellidos": "Robles Martín",
+    "nacimiento": "1958-04-12",
+    "sexo": "Mujer",
+    "antecedentes_personales": [
+      "Hipertensión desde 2016"
+    ],
+    "antecedentes_familiares": [
+      "Padre con ictus a los 72 años"
+    ],
+    "alergias": [
+      "Ninguna conocida"
+    ],
+    "diagnosticos_activos": [
+      "Hipertensión arterial",
+      "Dislipidemia"
+    ],
+    "medicacion_habitual": [
+      "Losartán 50 mg cada 24 h",
+      "Atorvastatina 20 mg por la noche"
+    ],
+    "habitos": [
+      "Camina 30 minutos, 5 días por semana",
+      "No fuma"
+    ],
+    "resumen": "Control tensional mejorado tras ajuste de dosis; dislipidemia en seguimiento.",
+    "consultas": [
+      {
+        "fecha": "2025-03-14",
+        "especialidad": "Medicina interna",
+        "motivo": "Cifras elevadas de presión arterial",
+        "anamnesis": "Registros domiciliarios de 150-160/90 mmHg pese a losartán 25 mg; sin cefalea ni dolor torácico.",
+        "exploracion": "Auscultación cardiopulmonar normal; sin edemas.",
+        "constantes": "TA 156/92 mmHg; FC 76 lpm",
+        "pruebas": "Creatinina 0,83 mg/dl; LDL 154 mg/dl.",
+        "diagnostico": "Hipertensión no controlada y dislipidemia.",
+        "tratamiento": "Aumentar losartán a 50 mg/día; iniciar atorvastatina 20 mg/noche.",
+        "plan": "Dieta baja en sal, control domiciliario y revisión en 3 meses."
+      },
+      {
+        "fecha": "2025-06-20",
+        "especialidad": "Medicina interna",
+        "motivo": "Revisión de hipertensión",
+        "anamnesis": "Buena tolerancia; media domiciliaria 128/78 mmHg.",
+        "exploracion": "Sin edemas; auscultación normal.",
+        "constantes": "TA 130/80 mmHg; FC 72 lpm",
+        "pruebas": "Creatinina 0,86 mg/dl; potasio 4,3 mmol/l; LDL 96 mg/dl.",
+        "diagnostico": "Hipertensión controlada; mejoría del perfil lipídico.",
+        "tratamiento": "Mantener losartán 50 mg/día y atorvastatina 20 mg/noche.",
+        "plan": "Continuar actividad física; revisión en 6 meses."
+      }
+    ],
+    "id": "HRC-0001"
+  },
+  {
+    "nombre": "Mateo",
+    "apellidos": "Serrano Vega",
+    "nacimiento": "2016-09-03",
+    "sexo": "Hombre",
+    "antecedentes_personales": [
+      "Dermatitis atópica leve"
+    ],
+    "antecedentes_familiares": [
+      "Madre con asma"
+    ],
+    "alergias": [
+      "Ninguna conocida"
+    ],
+    "diagnosticos_activos": [
+      "Asma leve persistente"
+    ],
+    "medicacion_habitual": [
+      "Budesonida inhalada 100 µg: 1 inhalación cada 12 h",
+      "Salbutamol inhalado a demanda"
+    ],
+    "habitos": [
+      "Juega al fútbol",
+      "Sin exposición al humo en domicilio"
+    ],
+    "resumen": "Síntomas respiratorios reducidos tras iniciar corticoide inhalado.",
+    "consultas": [
+      {
+        "fecha": "2025-02-05",
+        "especialidad": "Pediatría",
+        "motivo": "Tos nocturna recurrente",
+        "anamnesis": "Tos dos noches por semana y sibilancias con ejercicio; salbutamol ocasional.",
+        "exploracion": "Buen estado; sibilancias espiratorias leves.",
+        "constantes": "SatO₂ 98%; FC 92 lpm",
+        "pruebas": "Espirometría: obstrucción leve reversible tras broncodilatador.",
+        "diagnostico": "Asma leve persistente.",
+        "tratamiento": "Iniciar budesonida inhalada 100 µg cada 12 h; salbutamol a demanda.",
+        "plan": "Enseñar técnica inhalatoria y revisar en 8 semanas."
+      },
+      {
+        "fecha": "2025-04-09",
+        "especialidad": "Pediatría",
+        "motivo": "Control del asma",
+        "anamnesis": "Sin despertares; una dosis de rescate en el último mes.",
+        "exploracion": "Auscultación pulmonar normal.",
+        "constantes": "SatO₂ 99%; FC 84 lpm",
+        "pruebas": "Control clínico favorable; no se repite espirometría.",
+        "diagnostico": "Asma bien controlada.",
+        "tratamiento": "Mantener budesonida; salbutamol solo a demanda.",
+        "plan": "Revisar técnica y control en 4 meses."
+      }
+    ],
+    "id": "HRC-0002"
+  },
+  {
+    "nombre": "Lucía",
+    "apellidos": "Mendoza Gil",
+    "nacimiento": "1987-11-18",
+    "sexo": "Mujer",
+    "antecedentes_personales": [
+      "Migraña episódica desde la adolescencia"
+    ],
+    "antecedentes_familiares": [
+      "Madre con migraña"
+    ],
+    "alergias": [
+      "Ninguna conocida"
+    ],
+    "diagnosticos_activos": [
+      "Migraña sin aura"
+    ],
+    "medicacion_habitual": [
+      "Propranolol 40 mg cada 12 h",
+      "Sumatriptán 50 mg al inicio de crisis, máximo según prescripción"
+    ],
+    "habitos": [
+      "No fuma",
+      "Sueño irregular por turnos"
+    ],
+    "resumen": "Menos crisis mensuales tras iniciar prevención.",
+    "consultas": [
+      {
+        "fecha": "2025-01-22",
+        "especialidad": "Neurología",
+        "motivo": "Aumento de cefaleas",
+        "anamnesis": "Cinco crisis al mes, pulsátiles, con náuseas y fotofobia; sin focalidad.",
+        "exploracion": "Exploración neurológica normal.",
+        "constantes": "TA 118/72 mmHg; FC 78 lpm",
+        "pruebas": "No hay signos de alarma que indiquen neuroimagen.",
+        "diagnostico": "Migraña sin aura de frecuencia elevada.",
+        "tratamiento": "Iniciar propranolol 40 mg cada 12 h; sumatriptán 50 mg en crisis.",
+        "plan": "Diario de cefaleas y revisión en 3 meses."
+      },
+      {
+        "fecha": "2025-05-07",
+        "especialidad": "Neurología",
+        "motivo": "Revisión de migraña",
+        "anamnesis": "Dos crisis al mes; tolera propranolol sin mareos.",
+        "exploracion": "Exploración neurológica normal.",
+        "constantes": "TA 112/70 mmHg; FC 66 lpm",
+        "pruebas": "Diario: descenso de cinco a dos crisis mensuales.",
+        "diagnostico": "Migraña con respuesta parcial favorable.",
+        "tratamiento": "Mantener tratamiento actual.",
+        "plan": "Regular sueño; revisión en 6 meses."
+      }
+    ],
+    "id": "HRC-0003"
+  },
+  {
+    "nombre": "Javier",
+    "apellidos": "Pardo Salas",
+    "nacimiento": "1971-07-26",
+    "sexo": "Hombre",
+    "antecedentes_personales": [
+      "Obesidad grado I"
+    ],
+    "antecedentes_familiares": [
+      "Madre con diabetes tipo 2"
+    ],
+    "alergias": [
+      "Ninguna conocida"
+    ],
+    "diagnosticos_activos": [
+      "Diabetes mellitus tipo 2",
+      "Obesidad"
+    ],
+    "medicacion_habitual": [
+      "Metformina 850 mg cada 12 h"
+    ],
+    "habitos": [
+      "Sedentarismo previo; inicia caminatas",
+      "No fuma"
+    ],
+    "resumen": "Diagnóstico reciente de diabetes con mejoría de HbA1c tras tratamiento y cambios de hábitos.",
+    "consultas": [
+      {
+        "fecha": "2025-02-18",
+        "especialidad": "Endocrinología",
+        "motivo": "Hiperglucemia en analítica",
+        "anamnesis": "Poliuria leve y aumento de sed; no pérdida de peso.",
+        "exploracion": "IMC 31 kg/m²; sin lesiones en pies.",
+        "constantes": "TA 132/82 mmHg; FC 74 lpm",
+        "pruebas": "Glucemia 168 mg/dl; HbA1c 8,1%; filtrado estimado 88 ml/min.",
+        "diagnostico": "Diabetes tipo 2 de nuevo diagnóstico.",
+        "tratamiento": "Metformina 850 mg: comenzar una vez al día y subir a cada 12 h si tolera.",
+        "plan": "Educación dietética y revisión con HbA1c en 3 meses."
+      },
+      {
+        "fecha": "2025-06-03",
+        "especialidad": "Endocrinología",
+        "motivo": "Control metabólico",
+        "anamnesis": "Tolera metformina; camina 40 minutos 4 días por semana.",
+        "exploracion": "Peso 3 kg inferior; pies sin lesiones.",
+        "constantes": "TA 126/78 mmHg; FC 70 lpm",
+        "pruebas": "HbA1c 6,9%; filtrado estimado 86 ml/min.",
+        "diagnostico": "Diabetes tipo 2 con mejor control.",
+        "tratamiento": "Mantener metformina 850 mg cada 12 h.",
+        "plan": "Continuar actividad y control en 6 meses."
+      }
+    ],
+    "id": "HRC-0004"
+  },
+  {
+    "nombre": "Carmen",
+    "apellidos": "Blanco Ríos",
+    "nacimiento": "1946-02-09",
+    "sexo": "Mujer",
+    "antecedentes_personales": [
+      "Artrosis de rodilla",
+      "Hipertensión controlada"
+    ],
+    "antecedentes_familiares": [
+      "Hermana con osteoporosis"
+    ],
+    "alergias": [
+      "Penicilina: exantema"
+    ],
+    "diagnosticos_activos": [
+      "Osteoporosis",
+      "Artrosis de rodilla"
+    ],
+    "medicacion_habitual": [
+      "Alendronato 70 mg semanal",
+      "Calcio y vitamina D diarios",
+      "Paracetamol 1 g a demanda"
+    ],
+    "habitos": [
+      "Camina con bastón",
+      "No fuma"
+    ],
+    "resumen": "Osteoporosis sin fracturas, con tratamiento antirresortivo bien tolerado.",
+    "consultas": [
+      {
+        "fecha": "2025-03-01",
+        "especialidad": "Reumatología",
+        "motivo": "Valoración de densitometría",
+        "anamnesis": "Dolor mecánico de rodilla; sin fracturas previas.",
+        "exploracion": "Crepitación de rodilla derecha, sin derrame.",
+        "constantes": "TA 134/76 mmHg",
+        "pruebas": "DEXA: T-score lumbar -2,7; vitamina D 24 ng/ml.",
+        "diagnostico": "Osteoporosis y artrosis de rodilla.",
+        "tratamiento": "Alendronato 70 mg semanal; calcio y vitamina D; paracetamol a demanda.",
+        "plan": "Explicar toma correcta de alendronato; ejercicio adaptado; revisión en 4 meses."
+      },
+      {
+        "fecha": "2025-07-11",
+        "especialidad": "Reumatología",
+        "motivo": "Seguimiento de osteoporosis",
+        "anamnesis": "Toma alendronato sin molestias digestivas; sin caídas.",
+        "exploracion": "Marcha estable con bastón; sin dolor vertebral.",
+        "constantes": "TA 130/74 mmHg",
+        "pruebas": "Vitamina D 32 ng/ml; no se repite DEXA aún.",
+        "diagnostico": "Osteoporosis en tratamiento; artrosis estable.",
+        "tratamiento": "Mantener pauta habitual.",
+        "plan": "Prevención de caídas; DEXA de control según calendario clínico."
+      }
+    ],
+    "id": "HRC-0005"
+  },
+  {
+    "nombre": "Nadia",
+    "apellidos": "Campos León",
+    "nacimiento": "1994-06-30",
+    "sexo": "Mujer",
+    "antecedentes_personales": [
+      "Rinitis alérgica estacional"
+    ],
+    "antecedentes_familiares": [
+      "Padre con atopia"
+    ],
+    "alergias": [
+      "Polen de gramíneas: rinoconjuntivitis"
+    ],
+    "diagnosticos_activos": [
+      "Rinitis alérgica estacional"
+    ],
+    "medicacion_habitual": [
+      "Mometasona nasal: 2 pulverizaciones por fosa al día en temporada",
+      "Cetirizina 10 mg a demanda"
+    ],
+    "habitos": [
+      "No fuma",
+      "Corre dos veces por semana"
+    ],
+    "resumen": "Mejoría de síntomas nasales con tratamiento tópico.",
+    "consultas": [
+      {
+        "fecha": "2025-04-02",
+        "especialidad": "Alergología",
+        "motivo": "Estornudos y congestión primaveral",
+        "anamnesis": "Rinorrea acuosa y prurito ocular en primavera; sin disnea.",
+        "exploracion": "Mucosa nasal pálida; conjuntivas ligeramente hiperémicas.",
+        "constantes": "Constantes estables; sin fiebre",
+        "pruebas": "Prueba cutánea positiva para gramíneas.",
+        "diagnostico": "Rinitis alérgica por pólenes.",
+        "tratamiento": "Mometasona nasal diaria en temporada y cetirizina a demanda.",
+        "plan": "Medidas de reducción de exposición; revisión en 2 meses."
+      },
+      {
+        "fecha": "2025-06-10",
+        "especialidad": "Alergología",
+        "motivo": "Revisión estacional",
+        "anamnesis": "Menos congestión; leve picor ocular ocasional.",
+        "exploracion": "Mucosa nasal sin edema importante.",
+        "constantes": "Constantes estables; sin fiebre",
+        "pruebas": "No se precisan nuevas pruebas.",
+        "diagnostico": "Rinitis alérgica controlada.",
+        "tratamiento": "Mantener pauta durante polinización.",
+        "plan": "Revisar antes de la próxima temporada si reaparecen síntomas."
+      }
+    ],
+    "id": "HRC-0006"
+  },
+  {
+    "nombre": "Samuel",
+    "apellidos": "Iglesias Mora",
+    "nacimiento": "1962-12-05",
+    "sexo": "Hombre",
+    "antecedentes_personales": [
+      "Tabaquismo previo de 25 paquetes-año"
+    ],
+    "antecedentes_familiares": [
+      "Padre con EPOC"
+    ],
+    "alergias": [
+      "Ninguna conocida"
+    ],
+    "diagnosticos_activos": [
+      "EPOC moderada"
+    ],
+    "medicacion_habitual": [
+      "Tiotropio inhalado 18 µg al día",
+      "Salbutamol inhalado a demanda"
+    ],
+    "habitos": [
+      "Exfumador desde 2023",
+      "Paseos diarios"
+    ],
+    "resumen": "Disnea de esfuerzo estable con broncodilatador de larga duración.",
+    "consultas": [
+      {
+        "fecha": "2025-02-27",
+        "especialidad": "Neumología",
+        "motivo": "Disnea al subir escaleras",
+        "anamnesis": "Disnea progresiva de esfuerzo y tos matutina; sin exacerbaciones recientes.",
+        "exploracion": "Espiración prolongada; sin cianosis.",
+        "constantes": "SatO₂ 96%; FC 80 lpm",
+        "pruebas": "Espirometría posbroncodilatador: FEV1/FVC 0,61; FEV1 64%.",
+        "diagnostico": "EPOC moderada.",
+        "tratamiento": "Iniciar tiotropio diario; salbutamol a demanda.",
+        "plan": "Confirmar técnica inhalatoria, vacunas al día y revisión en 3 meses."
+      },
+      {
+        "fecha": "2025-06-06",
+        "especialidad": "Neumología",
+        "motivo": "Control respiratorio",
+        "anamnesis": "Menos disnea; sin exacerbaciones ni uso frecuente de rescate.",
+        "exploracion": "Murmullo vesicular conservado, espiración discretamente prolongada.",
+        "constantes": "SatO₂ 97%; FC 76 lpm",
+        "pruebas": "No se precisan nuevas pruebas en esta visita.",
+        "diagnostico": "EPOC estable.",
+        "tratamiento": "Mantener tiotropio y rescate a demanda.",
+        "plan": "Continuar abstinencia tabáquica; control en 6 meses."
+      }
+    ],
+    "id": "HRC-0007"
+  },
+  {
+    "nombre": "Irene",
+    "apellidos": "Fuentes Prieto",
+    "nacimiento": "2003-08-21",
+    "sexo": "Mujer",
+    "antecedentes_personales": [
+      "Ferropenia previa por menstruaciones abundantes"
+    ],
+    "antecedentes_familiares": [
+      "Madre con hipotiroidismo"
+    ],
+    "alergias": [
+      "Ninguna conocida"
+    ],
+    "diagnosticos_activos": [
+      "Anemia ferropénica en resolución"
+    ],
+    "medicacion_habitual": [
+      "Sulfato ferroso: 1 comprimido en días alternos"
+    ],
+    "habitos": [
+      "Dieta con bajo aporte inicial de hierro",
+      "No fuma"
+    ],
+    "resumen": "La hemoglobina se normalizó; continúa reposición de reservas de hierro.",
+    "consultas": [
+      {
+        "fecha": "2025-01-16",
+        "especialidad": "Medicina interna",
+        "motivo": "Cansancio",
+        "anamnesis": "Fatiga de tres meses y reglas abundantes; sin sangrado digestivo.",
+        "exploracion": "Palidez conjuntival leve.",
+        "constantes": "TA 110/68 mmHg; FC 88 lpm",
+        "pruebas": "Hb 10,4 g/dl; ferritina 8 ng/ml; VCM 75 fl.",
+        "diagnostico": "Anemia ferropénica probable por pérdidas menstruales.",
+        "tratamiento": "Sulfato ferroso en días alternos.",
+        "plan": "Consejo nutricional, valoración ginecológica y analítica en 3 meses."
+      },
+      {
+        "fecha": "2025-04-24",
+        "especialidad": "Medicina interna",
+        "motivo": "Control de anemia",
+        "anamnesis": "Mejor energía; tolera hierro. Pendiente valoración ginecológica.",
+        "exploracion": "Sin palidez evidente.",
+        "constantes": "TA 112/70 mmHg; FC 76 lpm",
+        "pruebas": "Hb 12,5 g/dl; ferritina 22 ng/ml.",
+        "diagnostico": "Anemia corregida, depósitos aún bajos.",
+        "tratamiento": "Continuar hierro 2 meses más.",
+        "plan": "Repetir hemograma y ferritina; completar valoración ginecológica."
+      }
+    ],
+    "id": "HRC-0008"
+  },
+  {
+    "nombre": "Andrés",
+    "apellidos": "Lara Núñez",
+    "nacimiento": "1980-10-14",
+    "sexo": "Hombre",
+    "antecedentes_personales": [
+      "Cólico renal en 2019"
+    ],
+    "antecedentes_familiares": [
+      "Hermano con litiasis renal"
+    ],
+    "alergias": [
+      "Ninguna conocida"
+    ],
+    "diagnosticos_activos": [
+      "Litiasis renal recurrente"
+    ],
+    "medicacion_habitual": [
+      "Ninguna medicación habitual"
+    ],
+    "habitos": [
+      "Ingesta hídrica ahora cercana a 2 litros/día",
+      "No fuma"
+    ],
+    "resumen": "Litiasis pequeña no obstructiva en vigilancia.",
+    "consultas": [
+      {
+        "fecha": "2025-05-12",
+        "especialidad": "Urología",
+        "motivo": "Dolor lumbar derecho",
+        "anamnesis": "Episodio de dolor cólico autolimitado; sin fiebre ni disuria.",
+        "exploracion": "Abdomen blando; puñopercusión derecha levemente dolorosa.",
+        "constantes": "TA 124/78 mmHg; T 36,7 °C",
+        "pruebas": "Ecografía: cálculo de 4 mm en uréter distal derecho, dilatación leve; creatinina normal.",
+        "diagnostico": "Cólico renal por litiasis ureteral.",
+        "tratamiento": "Analgesia con ibuprofeno 400 mg cada 8 h durante 3 días con comida si precisa.",
+        "plan": "Hidratación, filtrar orina y acudir si fiebre, anuria o dolor no controlado."
+      },
+      {
+        "fecha": "2025-06-23",
+        "especialidad": "Urología",
+        "motivo": "Revisión tras cólico",
+        "anamnesis": "Expulsó un cálculo; sin dolor desde entonces.",
+        "exploracion": "Abdomen y puñopercusión normales.",
+        "constantes": "TA 120/76 mmHg; T 36,5 °C",
+        "pruebas": "Ecografía: sin obstrucción; cálculo renal no obstructivo de 2 mm.",
+        "diagnostico": "Resolución de litiasis ureteral; microlitiasis renal.",
+        "tratamiento": "Suspender analgesia; sin fármaco habitual.",
+        "plan": "Hidratación y reducción de sal; ecografía de control en un año."
+      }
+    ],
+    "id": "HRC-0009"
+  },
+  {
+    "nombre": "Pilar",
+    "apellidos": "Crespo Vidal",
+    "nacimiento": "1952-01-31",
+    "sexo": "Mujer",
+    "antecedentes_personales": [
+      "Hipotiroidismo desde 2018"
+    ],
+    "antecedentes_familiares": [
+      "Hija con tiroiditis autoinmune"
+    ],
+    "alergias": [
+      "Ninguna conocida"
+    ],
+    "diagnosticos_activos": [
+      "Hipotiroidismo primario"
+    ],
+    "medicacion_habitual": [
+      "Levotiroxina 75 µg cada mañana en ayunas"
+    ],
+    "habitos": [
+      "No fuma",
+      "Actividad física ligera"
+    ],
+    "resumen": "TSH normalizada tras ajuste de levotiroxina.",
+    "consultas": [
+      {
+        "fecha": "2025-02-12",
+        "especialidad": "Endocrinología",
+        "motivo": "Cansancio y control tiroideo",
+        "anamnesis": "Cansancio leve con levotiroxina 50 µg/día; toma correcta.",
+        "exploracion": "Sin bocio ni edema.",
+        "constantes": "TA 128/74 mmHg; FC 68 lpm",
+        "pruebas": "TSH 7,1 mUI/l; T4 libre normal baja.",
+        "diagnostico": "Hipotiroidismo infratratado.",
+        "tratamiento": "Subir levotiroxina a 75 µg/día.",
+        "plan": "Repetir TSH en 8 semanas."
+      },
+      {
+        "fecha": "2025-04-17",
+        "especialidad": "Endocrinología",
+        "motivo": "Revisión tras ajuste",
+        "anamnesis": "Menor cansancio; sin palpitaciones.",
+        "exploracion": "Sin temblor; exploración cervical normal.",
+        "constantes": "TA 126/72 mmHg; FC 72 lpm",
+        "pruebas": "TSH 2,4 mUI/l.",
+        "diagnostico": "Hipotiroidismo controlado.",
+        "tratamiento": "Mantener levotiroxina 75 µg/día.",
+        "plan": "Control analítico en 6-12 meses."
+      }
+    ],
+    "id": "HRC-0010"
+  },
+  {
+    "nombre": "Diego",
+    "apellidos": "Molina Castro",
+    "nacimiento": "2012-03-07",
+    "sexo": "Hombre",
+    "antecedentes_personales": [
+      "Sin antecedentes relevantes"
+    ],
+    "antecedentes_familiares": [
+      "Madre con dermatitis atópica"
+    ],
+    "alergias": [
+      "Ninguna conocida"
+    ],
+    "diagnosticos_activos": [
+      "Dermatitis atópica"
+    ],
+    "medicacion_habitual": [
+      "Emoliente diario",
+      "Hidrocortisona tópica al 1% en brotes cortos"
+    ],
+    "habitos": [
+      "Practica natación",
+      "Evita jabones perfumados"
+    ],
+    "resumen": "Brote flexural resuelto; mantiene cuidados de barrera cutánea.",
+    "consultas": [
+      {
+        "fecha": "2025-01-30",
+        "especialidad": "Dermatología",
+        "motivo": "Eccema en pliegues",
+        "anamnesis": "Prurito y placas en codos y huecos poplíteos desde el invierno.",
+        "exploracion": "Placas eritematosas secas flexurales; sin sobreinfección.",
+        "constantes": "Afebril; resto de constantes no necesarias",
+        "pruebas": "Diagnóstico clínico; no se requieren pruebas.",
+        "diagnostico": "Brote de dermatitis atópica.",
+        "tratamiento": "Emoliente dos veces al día; hidrocortisona 1% tópica 5 días en placas.",
+        "plan": "Baños cortos y revisión si supuración o empeoramiento."
+      },
+      {
+        "fecha": "2025-03-19",
+        "especialidad": "Dermatología",
+        "motivo": "Control de eccema",
+        "anamnesis": "Prurito mínimo tras tratamiento; usa emoliente a diario.",
+        "exploracion": "Piel seca leve, sin placas activas.",
+        "constantes": "Afebril",
+        "pruebas": "Sin pruebas complementarias.",
+        "diagnostico": "Dermatitis atópica controlada.",
+        "tratamiento": "Mantener emoliente; hidrocortisona solo en nuevos brotes breves.",
+        "plan": "Seguimiento según síntomas."
+      }
+    ],
+    "id": "HRC-0011"
+  },
+  {
+    "nombre": "Rosa",
+    "apellidos": "Delgado Peña",
+    "nacimiento": "1965-05-25",
+    "sexo": "Mujer",
+    "antecedentes_personales": [
+      "Reflujo gastroesofágico"
+    ],
+    "antecedentes_familiares": [
+      "Padre con cáncer colorrectal a los 78 años"
+    ],
+    "alergias": [
+      "Ninguna conocida"
+    ],
+    "diagnosticos_activos": [
+      "Enfermedad por reflujo gastroesofágico"
+    ],
+    "medicacion_habitual": [
+      "Omeprazol 20 mg cada mañana durante 8 semanas"
+    ],
+    "habitos": [
+      "Cena tarde con frecuencia",
+      "No fuma"
+    ],
+    "resumen": "Pirosis mejorada con inhibidor de bomba y medidas posturales.",
+    "consultas": [
+      {
+        "fecha": "2025-04-15",
+        "especialidad": "Aparato digestivo",
+        "motivo": "Ardor retroesternal",
+        "anamnesis": "Pirosis tras comidas y al acostarse; sin disfagia, anemia ni pérdida de peso.",
+        "exploracion": "Abdomen blando, no doloroso.",
+        "constantes": "TA 122/76 mmHg; FC 72 lpm",
+        "pruebas": "Hemograma normal; sin datos de alarma.",
+        "diagnostico": "Enfermedad por reflujo gastroesofágico.",
+        "tratamiento": "Omeprazol 20 mg por la mañana durante 8 semanas.",
+        "plan": "Evitar cenas tardías; elevar cabecera y revisar respuesta."
+      },
+      {
+        "fecha": "2025-06-17",
+        "especialidad": "Aparato digestivo",
+        "motivo": "Revisión de reflujo",
+        "anamnesis": "Pirosis casi ausente; ha adelantado la cena.",
+        "exploracion": "Abdomen sin hallazgos.",
+        "constantes": "TA 120/74 mmHg; FC 70 lpm",
+        "pruebas": "No precisa nuevas pruebas.",
+        "diagnostico": "Reflujo controlado.",
+        "tratamiento": "Completar 8 semanas y valorar retirada progresiva; uso posterior según síntomas.",
+        "plan": "Consultar si disfagia o pérdida de peso; seguir cribado colorrectal habitual."
+      }
+    ],
+    "id": "HRC-0012"
+  },
+  {
+    "nombre": "Hugo",
+    "apellidos": "Navarro Esteban",
+    "nacimiento": "1999-12-16",
+    "sexo": "Hombre",
+    "antecedentes_personales": [
+      "Esguince de tobillo izquierdo en 2021"
+    ],
+    "antecedentes_familiares": [
+      "Sin antecedentes familiares relevantes"
+    ],
+    "alergias": [
+      "Ninguna conocida"
+    ],
+    "diagnosticos_activos": [
+      "Tendinopatía rotuliana izquierda"
+    ],
+    "medicacion_habitual": [
+      "Ninguna medicación habitual"
+    ],
+    "habitos": [
+      "Juega baloncesto recreativo",
+      "No fuma"
+    ],
+    "resumen": "Dolor rotuliano en mejoría con fisioterapia y ajuste de carga.",
+    "consultas": [
+      {
+        "fecha": "2025-03-28",
+        "especialidad": "Traumatología",
+        "motivo": "Dolor anterior de rodilla",
+        "anamnesis": "Dolor al saltar desde hace dos meses; sin traumatismo agudo ni bloqueo.",
+        "exploracion": "Dolor en polo inferior de rótula; estabilidad y movilidad conservadas.",
+        "constantes": "Constantes no necesarias",
+        "pruebas": "Ecografía: engrosamiento proximal del tendón rotuliano sin rotura.",
+        "diagnostico": "Tendinopatía rotuliana izquierda.",
+        "tratamiento": "Fisioterapia con ejercicios progresivos; paracetamol ocasional si dolor.",
+        "plan": "Reducir saltos temporalmente y revisar en 8 semanas."
+      },
+      {
+        "fecha": "2025-05-29",
+        "especialidad": "Traumatología",
+        "motivo": "Control de rodilla",
+        "anamnesis": "Dolor menor; vuelve gradualmente al entrenamiento.",
+        "exploracion": "Dolor leve a palpación; fuerza conservada.",
+        "constantes": "Constantes no necesarias",
+        "pruebas": "Sin nueva imagen por evolución favorable.",
+        "diagnostico": "Tendinopatía en mejoría.",
+        "tratamiento": "Continuar ejercicios de fuerza; sin analgesia habitual.",
+        "plan": "Progresión de carga guiada por síntomas; alta si resolución."
+      }
+    ],
+    "id": "HRC-0013"
+  },
+  {
+    "nombre": "Marina",
+    "apellidos": "Ortiz Rubio",
+    "nacimiento": "1976-08-02",
+    "sexo": "Mujer",
+    "antecedentes_personales": [
+      "Ansiedad episódica"
+    ],
+    "antecedentes_familiares": [
+      "Hermana con depresión"
+    ],
+    "alergias": [
+      "Ninguna conocida"
+    ],
+    "diagnosticos_activos": [
+      "Trastorno de ansiedad generalizada"
+    ],
+    "medicacion_habitual": [
+      "Sertralina 50 mg cada mañana"
+    ],
+    "habitos": [
+      "No fuma",
+      "Practica respiración y paseos diarios"
+    ],
+    "resumen": "Ansiedad y sueño mejorados con tratamiento y apoyo psicológico.",
+    "consultas": [
+      {
+        "fecha": "2025-01-09",
+        "especialidad": "Salud mental",
+        "motivo": "Preocupación persistente e insomnio",
+        "anamnesis": "Preocupación excesiva durante 8 meses, tensión e insomnio; niega ideación suicida.",
+        "exploracion": "Colaboradora, discurso coherente; ánimo ansioso.",
+        "constantes": "TA 116/72 mmHg; FC 82 lpm",
+        "pruebas": "GAD-7: 15 puntos; TSH normal.",
+        "diagnostico": "Trastorno de ansiedad generalizada.",
+        "tratamiento": "Sertralina 25 mg/día 1 semana, luego 50 mg/día; iniciar psicoterapia.",
+        "plan": "Explicar latencia de efecto y revisar en 6 semanas."
+      },
+      {
+        "fecha": "2025-03-06",
+        "especialidad": "Salud mental",
+        "motivo": "Revisión de ansiedad",
+        "anamnesis": "Menos preocupación y mejor sueño; buena tolerancia, sin ideación suicida.",
+        "exploracion": "Afecto más tranquilo; sin alteraciones del pensamiento.",
+        "constantes": "TA 114/70 mmHg; FC 74 lpm",
+        "pruebas": "GAD-7: 7 puntos.",
+        "diagnostico": "Ansiedad generalizada en mejoría.",
+        "tratamiento": "Mantener sertralina 50 mg/día y psicoterapia.",
+        "plan": "Revisión en 3 meses; continuar estrategias de manejo de estrés."
+      }
+    ],
+    "id": "HRC-0014"
+  },
+  {
+    "nombre": "Adrián",
+    "apellidos": "Vega Solís",
+    "nacimiento": "2008-05-11",
+    "sexo": "Hombre",
+    "antecedentes_personales": [
+      "Rinitis alérgica"
+    ],
+    "antecedentes_familiares": [
+      "Padre con miopía"
+    ],
+    "alergias": [
+      "Ninguna conocida"
+    ],
+    "diagnosticos_activos": [
+      "Miopía bilateral"
+    ],
+    "medicacion_habitual": [
+      "Ninguna medicación habitual"
+    ],
+    "habitos": [
+      "Estudia con pantallas varias horas al día",
+      "Hace deporte escolar"
+    ],
+    "resumen": "Miopía leve corregida con gafas.",
+    "consultas": [
+      {
+        "fecha": "2025-02-06",
+        "especialidad": "Oftalmología",
+        "motivo": "Visión borrosa de lejos",
+        "anamnesis": "Dificultad para leer la pizarra; sin dolor ocular.",
+        "exploracion": "Segmento anterior y fondo de ojo normales.",
+        "constantes": "Constantes no necesarias",
+        "pruebas": "Refracción: -1,25 D OD y -1,00 D OI; agudeza visual corregida 1,0.",
+        "diagnostico": "Miopía bilateral leve.",
+        "tratamiento": "Prescribir gafas para visión lejana.",
+        "plan": "Pausas visuales y revisión anual."
+      },
+      {
+        "fecha": "2025-11-13",
+        "especialidad": "Oftalmología",
+        "motivo": "Control de graduación",
+        "anamnesis": "Buena visión con gafas; sin nuevos síntomas.",
+        "exploracion": "Exploración ocular sin cambios.",
+        "constantes": "Constantes no necesarias",
+        "pruebas": "Refracción estable; agudeza visual corregida 1,0 ambos ojos.",
+        "diagnostico": "Miopía estable.",
+        "tratamiento": "Mantener corrección óptica.",
+        "plan": "Revisión en un año."
+      }
+    ],
+    "id": "HRC-0015"
+  },
+  {
+    "nombre": "Teresa",
+    "apellidos": "Santos Abril",
+    "nacimiento": "1939-09-29",
+    "sexo": "Mujer",
+    "antecedentes_personales": [
+      "Fibrilación auricular conocida",
+      "Hipertensión"
+    ],
+    "antecedentes_familiares": [
+      "Madre con ictus"
+    ],
+    "alergias": [
+      "Ninguna conocida"
+    ],
+    "diagnosticos_activos": [
+      "Fibrilación auricular permanente",
+      "Hipertensión arterial"
+    ],
+    "medicacion_habitual": [
+      "Apixabán 5 mg cada 12 h",
+      "Bisoprolol 2,5 mg/día",
+      "Amlodipino 5 mg/día"
+    ],
+    "habitos": [
+      "Vive de forma autónoma",
+      "No fuma"
+    ],
+    "resumen": "Frecuencia ventricular y presión arterial controladas; anticoagulación sin sangrados.",
+    "consultas": [
+      {
+        "fecha": "2025-02-21",
+        "especialidad": "Cardiología",
+        "motivo": "Revisión de fibrilación auricular",
+        "anamnesis": "Palpitaciones ocasionales; sin síncope ni sangrado.",
+        "exploracion": "Pulso irregular; sin signos de insuficiencia cardiaca.",
+        "constantes": "TA 144/84 mmHg; FC 92 lpm",
+        "pruebas": "ECG: fibrilación auricular a 90 lpm; creatinina 0,79 mg/dl.",
+        "diagnostico": "FA permanente con control de frecuencia mejorable; hipertensión.",
+        "tratamiento": "Mantener apixabán; subir bisoprolol a 2,5 mg/día y añadir amlodipino 5 mg/día.",
+        "plan": "Control de pulso y TA; revisión en 3 meses."
+      },
+      {
+        "fecha": "2025-05-22",
+        "especialidad": "Cardiología",
+        "motivo": "Seguimiento cardiovascular",
+        "anamnesis": "Sin palpitaciones limitantes ni hemorragias.",
+        "exploracion": "Pulso irregular a frecuencia moderada; sin edemas.",
+        "constantes": "TA 128/76 mmHg; FC 74 lpm",
+        "pruebas": "ECG: FA a 72 lpm; hemoglobina y función renal normales.",
+        "diagnostico": "FA e hipertensión controladas.",
+        "tratamiento": "Mantener apixabán, bisoprolol y amlodipino.",
+        "plan": "Revisar función renal y hemograma periódicamente; control en 6 meses."
+      }
+    ],
+    "id": "HRC-0016"
+  },
+  {
+    "nombre": "Óscar",
+    "apellidos": "Rey Cabrera",
+    "nacimiento": "1969-03-18",
+    "sexo": "Hombre",
+    "antecedentes_personales": [
+      "Prediabetes",
+      "Hiperuricemia"
+    ],
+    "antecedentes_familiares": [
+      "Padre con gota"
+    ],
+    "alergias": [
+      "Ninguna conocida"
+    ],
+    "diagnosticos_activos": [
+      "Gota",
+      "Prediabetes"
+    ],
+    "medicacion_habitual": [
+      "Alopurinol 100 mg/día"
+    ],
+    "habitos": [
+      "Reduce alcohol y bebidas azucaradas",
+      "Camina tres días por semana"
+    ],
+    "resumen": "Sin nuevos ataques de gota desde inicio de tratamiento reductor de urato.",
+    "consultas": [
+      {
+        "fecha": "2025-03-07",
+        "especialidad": "Reumatología",
+        "motivo": "Artritis aguda de dedo gordo",
+        "anamnesis": "Primer episodio de dolor intenso en primera metatarsofalángica derecha; sin fiebre.",
+        "exploracion": "Articulación caliente, roja y muy dolorosa.",
+        "constantes": "T 36,8 °C; TA 130/82 mmHg",
+        "pruebas": "Ácido úrico 8,9 mg/dl; función renal normal; ecografía compatible con depósito de urato.",
+        "diagnostico": "Artritis gotosa aguda.",
+        "tratamiento": "Naproxeno 500 mg cada 12 h durante 5 días con comida; tras resolver, iniciar alopurinol 100 mg/día con profilaxis individualizada.",
+        "plan": "Explicar signos de infección articular y revisar urato."
+      },
+      {
+        "fecha": "2025-06-12",
+        "especialidad": "Reumatología",
+        "motivo": "Control de gota",
+        "anamnesis": "Sin nuevas crisis; tolera alopurinol.",
+        "exploracion": "Articulación sin inflamación.",
+        "constantes": "TA 126/78 mmHg",
+        "pruebas": "Ácido úrico 5,7 mg/dl; creatinina 0,9 mg/dl.",
+        "diagnostico": "Gota controlada con urato objetivo.",
+        "tratamiento": "Mantener alopurinol 100 mg/día; analgésico agudo suspendido.",
+        "plan": "Hidratación y control de urato en 6 meses."
+      }
+    ],
+    "id": "HRC-0017"
+  },
+  {
+    "nombre": "Claudia",
+    "apellidos": "Peña Cordero",
+    "nacimiento": "1983-01-04",
+    "sexo": "Mujer",
+    "antecedentes_personales": [
+      "Endometriosis tratada con cirugía conservadora en 2018"
+    ],
+    "antecedentes_familiares": [
+      "Madre con miomas uterinos"
+    ],
+    "alergias": [
+      "Ninguna conocida"
+    ],
+    "diagnosticos_activos": [
+      "Dismenorrea secundaria"
+    ],
+    "medicacion_habitual": [
+      "Anticonceptivo hormonal combinado diario"
+    ],
+    "habitos": [
+      "No fuma",
+      "Actividad física moderada"
+    ],
+    "resumen": "Dolor menstrual reducido con tratamiento hormonal.",
+    "consultas": [
+      {
+        "fecha": "2025-02-03",
+        "especialidad": "Ginecología",
+        "motivo": "Dolor menstrual creciente",
+        "anamnesis": "Dismenorrea de 6 meses sin sangrado intermenstrual; no desea gestación actualmente.",
+        "exploracion": "Exploración pélvica sin masas palpables.",
+        "constantes": "TA 118/74 mmHg; FC 72 lpm",
+        "pruebas": "Ecografía transvaginal: pequeño endometrioma estable de 2 cm.",
+        "diagnostico": "Dismenorrea en contexto de endometriosis.",
+        "tratamiento": "Iniciar anticonceptivo hormonal combinado tras evaluar contraindicaciones.",
+        "plan": "Diario de dolor y revisión en 3 meses."
+      },
+      {
+        "fecha": "2025-05-15",
+        "especialidad": "Ginecología",
+        "motivo": "Revisión del dolor",
+        "anamnesis": "Menor dolor y menstruación más ligera; sin efectos adversos.",
+        "exploracion": "Exploración sin cambios relevantes.",
+        "constantes": "TA 116/72 mmHg; FC 70 lpm",
+        "pruebas": "Ecografía: endometrioma estable de 2 cm.",
+        "diagnostico": "Endometriosis estable; dismenorrea mejorada.",
+        "tratamiento": "Mantener anticonceptivo hormonal combinado.",
+        "plan": "Revisión clínica y ecográfica en 6-12 meses."
+      }
+    ],
+    "id": "HRC-0018"
+  },
+  {
+    "nombre": "Raúl",
+    "apellidos": "Benítez Arroyo",
+    "nacimiento": "1978-07-09",
+    "sexo": "Hombre",
+    "antecedentes_personales": [
+      "Apnea obstructiva del sueño",
+      "Sobrepeso"
+    ],
+    "antecedentes_familiares": [
+      "Hermano con apnea del sueño"
+    ],
+    "alergias": [
+      "Ninguna conocida"
+    ],
+    "diagnosticos_activos": [
+      "Apnea obstructiva del sueño"
+    ],
+    "medicacion_habitual": [
+      "CPAP nocturna"
+    ],
+    "habitos": [
+      "Trabaja turnos diurnos",
+      "No fuma"
+    ],
+    "resumen": "Somnolencia diurna mejorada con adherencia a CPAP.",
+    "consultas": [
+      {
+        "fecha": "2025-01-28",
+        "especialidad": "Neumología",
+        "motivo": "Ronquido y somnolencia",
+        "anamnesis": "Pausas respiratorias observadas y sueño no reparador.",
+        "exploracion": "IMC 29 kg/m²; orofaringe estrecha.",
+        "constantes": "TA 136/84 mmHg; FC 78 lpm",
+        "pruebas": "Poligrafía respiratoria: índice apnea-hipopnea 24/h.",
+        "diagnostico": "Apnea obstructiva del sueño moderada.",
+        "tratamiento": "Indicar CPAP nocturna con ajuste de presión.",
+        "plan": "Higiene de sueño, control de peso y revisión de adherencia."
+      },
+      {
+        "fecha": "2025-04-30",
+        "especialidad": "Neumología",
+        "motivo": "Control de CPAP",
+        "anamnesis": "Usa CPAP más de 6 h/noche; menos somnolencia.",
+        "exploracion": "Exploración cardiopulmonar normal.",
+        "constantes": "TA 130/80 mmHg; FC 74 lpm",
+        "pruebas": "Descarga de CPAP: uso 92% de noches; IAH residual 3/h.",
+        "diagnostico": "Apnea bien controlada con CPAP.",
+        "tratamiento": "Mantener CPAP nocturna.",
+        "plan": "Continuar control de peso; revisión anual."
+      }
+    ],
+    "id": "HRC-0019"
+  },
+  {
+    "nombre": "Alba",
+    "apellidos": "Herrera Lozano",
+    "nacimiento": "1991-04-27",
+    "sexo": "Mujer",
+    "antecedentes_personales": [
+      "Sin antecedentes personales relevantes"
+    ],
+    "antecedentes_familiares": [
+      "Abuela con enfermedad celíaca"
+    ],
+    "alergias": [
+      "Ninguna conocida"
+    ],
+    "diagnosticos_activos": [
+      "Enfermedad celíaca"
+    ],
+    "medicacion_habitual": [
+      "Ninguna medicación habitual"
+    ],
+    "habitos": [
+      "Dieta estricta sin gluten desde diagnóstico",
+      "No fuma"
+    ],
+    "resumen": "Síntomas digestivos resueltos con dieta sin gluten supervisada.",
+    "consultas": [
+      {
+        "fecha": "2025-02-14",
+        "especialidad": "Aparato digestivo",
+        "motivo": "Diarrea crónica y distensión",
+        "anamnesis": "Deposiciones blandas de 6 meses y pérdida de 3 kg; consume gluten.",
+        "exploracion": "Abdomen distendido, blando, sin defensa.",
+        "constantes": "TA 114/72 mmHg; FC 78 lpm",
+        "pruebas": "Antitransglutaminasa IgA elevada; IgA total normal; biopsia duodenal compatible.",
+        "diagnostico": "Enfermedad celíaca confirmada.",
+        "tratamiento": "Iniciar dieta estricta sin gluten con asesoramiento nutricional.",
+        "plan": "Revisar serología y estado nutricional en 6 meses."
+      },
+      {
+        "fecha": "2025-08-20",
+        "especialidad": "Aparato digestivo",
+        "motivo": "Seguimiento de celiaquía",
+        "anamnesis": "Deposiciones normales y recupera 2 kg; buena adherencia.",
+        "exploracion": "Abdomen sin distensión ni dolor.",
+        "constantes": "TA 116/74 mmHg; FC 72 lpm",
+        "pruebas": "Antitransglutaminasa IgA descendente; hemograma normal.",
+        "diagnostico": "Enfermedad celíaca con respuesta clínica.",
+        "tratamiento": "Mantener dieta estricta sin gluten.",
+        "plan": "Seguimiento nutricional y serológico anual."
+      }
+    ],
+    "id": "HRC-0020"
+  }
+]
