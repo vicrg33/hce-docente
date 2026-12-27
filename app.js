@@ -21,7 +21,7 @@ function renderDetail(p){
   $('list-view').hidden=true; $('detail-view').hidden=false; document.title=`${p.nombre} ${p.apellidos} · HCE Docente`;
   window.scrollTo(0,0);
 }
-function route(){ const id=decodeURIComponent(location.hash.slice(1)); const p=state.patients.find(x=>x.id===id); if(p) renderDetail(p); else { $('detail-view').hidden=true; $('list-view').hidden=false; document.title='HCE Docente · Hospital Río Claro'; } }
+function route(){ const id=decodeURIComponent(location.hash.slice(1)); const p=state.patients.find(x=>x.id===id); if(p) renderDetail(p); else { $('detail-view').hidden=true; $('list-view').hidden=false; document.title='HCE Docente · Hospital Falso 123'; } }
 async function init(){try{const res=await fetch('./data/pacientes.json'); if(!res.ok) throw new Error(`HTTP ${res.status}`); const data=await res.json(); if(!Array.isArray(data)||data.length!==20) throw new Error('El archivo de datos debe contener 20 pacientes.'); state.patients=data; renderList(); route();}catch(e){$('status').innerHTML=`<div class="error">No se pudieron cargar las historias clínicas. Abre la web mediante un servidor local. ${esc(e.message)}</div>`;}}
 $('search').addEventListener('input',renderList);
 $('patient-rows').addEventListener('click',e=>{const row=e.target.closest('tr[data-id]'); if(row) location.hash=encodeURIComponent(row.dataset.id);});

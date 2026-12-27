@@ -1,4 +1,4 @@
-# HCE Docente · Hospital Río Claro
+# HCE Docente · Hospital Falso 123
 
 Aplicación web estática en español que simula la consulta de historias clínicas de un hospital ficticio. Contiene 20 pacientes inventados y 40 consultas. Su uso es exclusivamente docente y demostrativo.
 
